@@ -8,20 +8,20 @@
 
 A controller that reads a baby's heart rate and crying, decides a rocking motion, and drives a cradle. Four PYNQ Z2 boards, one communication backbone, one cradle.
 
-| Field        |                     |
-| ------------ | ------------------- |
-| **Team**     | 34 · 9 members      |
-| **Board**    | PYNQ Z2 (Zynq-7020) |
-| **Document** | v1.5 · Sections 1+2 |
-| **Updated**  | 15 October 2026     |
+| Field        |                       |
+| ------------ | --------------------- |
+| **Team**     | 34 · 9 members        |
+| **Board**    | PYNQ Z2 (Zynq-7020)   |
+| **Document** | v1.9 · Sections 1+2+3 |
+| **Updated**  | 21 November 2026      |
 
 ## Status [#status]
 
-| Status             | What                                | Detail                                             |
-| ------------------ | ----------------------------------- | -------------------------------------------------- |
-| ✅ **Done**         | Sections 1-2 in the design document | Requirements, architecture, communication protocol |
-| 🔶 **In progress** | Section 3 design description        | Per-submodule design, S1-S4                        |
-| ⬜ **Next**         | Board bring-up                      | Hardware time slots, 1 kHz PWM + comm verification |
+| Status             | What                                | Detail                                                                         |
+| ------------------ | ----------------------------------- | ------------------------------------------------------------------------------ |
+| ✅ **Done**         | Sections 1-3 in the design document | Requirements, architecture, communication protocol, the four submodule designs |
+| 🔶 **In progress** | Open points inside Section 3        | The 1 kHz clock, the 12 V output stage, the cry level calibration              |
+| ⬜ **Next**         | Board bring-up                      | Hardware time slots, 1 kHz PWM + comm verification                             |
 
 ## The team [#the-team]
 
