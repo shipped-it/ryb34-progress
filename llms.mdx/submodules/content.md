@@ -8,26 +8,30 @@
 
 Extracts heart rate from the LED signal; conditions its own signal before sending.
 
-Status: In design
+Chosen design: a light sensor plus a hardware Schmitt trigger, with the edge timing done in C. Schematics and the option comparison are in Section 3.1.
+
+Status: Design written by the owners, merged in v1.9
 
 ## S2 Crying [#s2-crying]
 
 Detects and filters cry level from the microphone signal.
 
-Status: In design
+Chosen design: a small op-amp front end on the breadboard, band filtering and loudness computed in software. The spectral analysis, schematics and LTspice checks are in Section 3.2.
+
+Status: Design written by the owners, merged in v1.9
 
 ## S3 Decision [#s3-decision]
 
 Fuses the two processed values into a (frequency, amplitude) decision; timestamps both inputs so misalignment shows on the LCD.
 
-Status: In design
+S3 has no analog front end: it reads the two boards, decides, and drives its own LCD. The stress matrix and the option comparison are in Section 3.3.
 
-<Callout type="info">
-  TODO: circuit will be added
-</Callout>
+Status: Design written and complete (v1.7, unchanged in v1.9)
 
 ## S4 Motor drivers [#s4-motor-drivers]
 
 Converts the (F, A) decision into two 1 kHz PWM signals on the motor-control connections; cradle supplies motor power.
 
-Status: In design
+Chosen design: two hardware PWM channels in the programmable logic, plus a 12 V output stage that is still to be drawn and tested. Section 3.4.
+
+Status: Design written by the owners, merged in v1.9
