@@ -8,7 +8,7 @@
   Section 3 now holds the Heartbeat, Crying, Decision and Motors designs written by the submodule owners, in the same format as Sections 1 and 2. The open points are listed inside each part.
 </Callout>
 
-**RYB_Team34_DesignDocument.pdf**, 42 pages
+**RYB_Team34_DesignDocument.pdf**, 44 pages
 
 [Download the PDF](/RYB_Team34_DesignDocument.pdf)
 
