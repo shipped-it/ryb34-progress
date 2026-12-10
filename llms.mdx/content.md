@@ -12,7 +12,7 @@ A controller that reads a baby's heart rate and crying, decides a rocking motion
 | ------------ | --------------------- |
 | **Team**     | 34 · 9 members        |
 | **Board**    | PYNQ Z2 (Zynq-7020)   |
-| **Document** | v1.9 · Sections 1+2+3 |
+| **Document** | v2.0 · Sections 1+2+3 |
 | **Updated**  | 21 November 2026      |
 
 ## Status [#status]

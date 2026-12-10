@@ -16,9 +16,9 @@ Status: Design written by the owners, merged in v1.9
 
 Detects and filters cry level from the microphone signal.
 
-Chosen design: a small op-amp front end on the breadboard, band filtering and loudness computed in software. The spectral analysis, schematics and LTspice checks are in Section 3.2.
+Chosen design: a small op-amp front end on the breadboard, band filtering and loudness computed in software. The spectral analysis, schematics, LTspice checks and the bench iterations with measured values are in Section 3.2.
 
-Status: Design written by the owners, merged in v1.9
+Status: Design written by the owners, merged in v1.9; bench iterations and measured metrics added in v2.0
 
 ## S3 Decision [#s3-decision]
 
@@ -32,6 +32,6 @@ Status: Design written and complete (v1.7, unchanged in v1.9)
 
 Converts the (F, A) decision into two 1 kHz PWM signals on the motor-control connections; cradle supplies motor power.
 
-Chosen design: two hardware PWM channels in the programmable logic, plus a 12 V output stage that is still to be drawn and tested. Section 3.4.
+Chosen design: two hardware PWM channels in the programmable logic, plus a 12 V low-side MOSFET output stage tested on the bench (configuration 3 of the three investigated). The output-stage comparison, duty mapping and preliminary tests are in Section 3.4.
 
-Status: Design written by the owners, merged in v1.9
+Status: Design written by the owners, merged in v1.9; output-stage bench comparison and tests added in v2.0
