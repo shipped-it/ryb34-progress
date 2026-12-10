@@ -49,21 +49,22 @@ One shared data wire (SDA) and one clock wire (SCL) with a common ground. S3 act
 
 
 
-<Callout type="success" title="Current version: Version 1.9, Section 3 complete">
-  Section 3 now holds the Heartbeat, Crying, Decision and Motors designs written by the submodule owners, in the same format as Sections 1 and 2. The open points are listed inside each part.
+<Callout type="success" title="Current version: Version 2.0, bench evidence merged">
+  Version 2.0 merges the cry and motors bench sections (issues 41 and 42): the crying iteration table and measured metrics, and the motors output-stage comparison, duty mapping and preliminary tests. Sections 1 to 3 hold the four submodule designs in the same format as Sections 1 and 2; the open points are listed inside each part.
 </Callout>
 
-**RYB_Team34_DesignDocument.pdf**, 44 pages
+**RYB_Team34_DesignDocument.pdf**, 51 pages
 
 [Download the PDF](/RYB_Team34_DesignDocument.pdf)
 
-<iframe src="/ryb34-progress/RYB_Team34_DesignDocument.pdf" title="Rock Your Baby, Design Document v1.9" className="w-full" style="{ height: '820px', border: '1px solid #dcdad2', borderRadius: '6px' }" />
+<iframe src="/ryb34-progress/RYB_Team34_DesignDocument.pdf" title="Rock Your Baby, Design Document v2.0" className="w-full" style="{ height: '820px', border: '1px solid #dcdad2', borderRadius: '6px' }" />
 
 ## Versions [#versions]
 
-| Version | Status                                                                                      |
-| ------- | ------------------------------------------------------------------------------------------- |
-| v1.9    | Sections 1, 2 and 3: requirements, communication, and the four submodule designs (S1 to S4) |
+| Version | Status                                                                                                                                                                       |
+| ------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| v2.0    | Merges the cry and motors bench sections (issues 41 and 42): crying iteration table and measured metrics, motors output-stage comparison, duty mapping and preliminary tests |
+| v1.9    | Sections 1, 2 and 3: requirements, communication, and the four submodule designs (S1 to S4)                                                                                  |
 
 
 # Overview (/)
@@ -80,7 +81,7 @@ A controller that reads a baby's heart rate and crying, decides a rocking motion
 | ------------ | --------------------- |
 | **Team**     | 34 · 9 members        |
 | **Board**    | PYNQ Z2 (Zynq-7020)   |
-| **Document** | v1.9 · Sections 1+2+3 |
+| **Document** | v2.0 · Sections 1+2+3 |
 | **Updated**  | 21 November 2026      |
 
 ## Status [#status]
@@ -132,9 +133,9 @@ Status: Design written by the owners, merged in v1.9
 
 Detects and filters cry level from the microphone signal.
 
-Chosen design: a small op-amp front end on the breadboard, band filtering and loudness computed in software. The spectral analysis, schematics and LTspice checks are in Section 3.2.
+Chosen design: a small op-amp front end on the breadboard, band filtering and loudness computed in software. The spectral analysis, schematics, LTspice checks and the bench iterations with measured values are in Section 3.2.
 
-Status: Design written by the owners, merged in v1.9
+Status: Design written by the owners, merged in v1.9; bench iterations and measured metrics added in v2.0
 
 ## S3 Decision [#s3-decision]
 
@@ -148,9 +149,9 @@ Status: Design written and complete (v1.7, unchanged in v1.9)
 
 Converts the (F, A) decision into two 1 kHz PWM signals on the motor-control connections; cradle supplies motor power.
 
-Chosen design: two hardware PWM channels in the programmable logic, plus a 12 V output stage that is still to be drawn and tested. Section 3.4.
+Chosen design: two hardware PWM channels in the programmable logic, plus a 12 V low-side MOSFET output stage tested on the bench (configuration 3 of the three investigated). The output-stage comparison, duty mapping and preliminary tests are in Section 3.4.
 
-Status: Design written by the owners, merged in v1.9
+Status: Design written by the owners, merged in v1.9; output-stage bench comparison and tests added in v2.0
 
 
 # Milestones (/timeline)
