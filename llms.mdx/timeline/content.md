@@ -11,5 +11,5 @@
 | 16 Oct 23:59 | P\&PD peer review (midterm)                                    | Upcoming |
 | 19 Nov       | Section 3 draft: the four submodule designs written and merged | ✅ Done   |
 | 3 Dec        | Demo 2                                                         | Upcoming |
-| 10 Dec       | Section 3 final                                                | Upcoming |
+| 10 Dec       | Section 3 final                                                | ✅ Done   |
 | 14 Jan 2027  | Sections 4+5 + final demo                                      | Upcoming |
