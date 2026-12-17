@@ -5,7 +5,7 @@
 
 
 <Callout type="success" title="Current version: Version 2.1 — Sections 4 and 5 draft">
-  Version 2.0 merges the cry and motors bench sections (issues 41 and 42): the crying iteration table and measured metrics, and the motors output-stage comparison, duty mapping and preliminary tests. Sections 1 to 3 hold the four submodule designs in the same format as Sections 1 and 2; the open points are listed inside each part. Version 2.1 (12 December 2026) drafts Sections 4 and 5 — the per-signal submodule tests and the product-level test — from the 12 December host runs (comm and crying suites, decision twin and 6000-run batch, four-mode backbone rehearsal); the point grids follow the course template (25 per submodule, 45 at product level).
+  Version 2.0 merges the cry and motors bench sections (issues 41 and 42): the crying iteration table and measured metrics, and the motors output-stage comparison, duty mapping and preliminary tests. Sections 1 to 3 hold the four submodule designs in the same format as Sections 1 and 2; the open points are listed inside each part. Version 2.1 (12 December 2026) drafts Sections 4 and 5, the per-signal submodule tests and the product-level test, from the 12 December host runs (comm and crying suites, decision twin and 6000-run batch, four-mode backbone rehearsal); the point grids follow the course template (25 per submodule, 45 at product level).
 </Callout>
 
 **RYB_Team34_DesignDocument.pdf**, 57 pages
